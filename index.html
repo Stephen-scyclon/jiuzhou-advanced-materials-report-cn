@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>九洲药业先进材料拓展图谱</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%230b6f78'/%3E%3Cpath d='M4 5h8v2H9v5H7V7H4z' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css?v=20260602-access-gate">
+</head>
+<body data-lang="zh" class="access-locked">
+  <section class="access-gate" id="accessGate" aria-labelledby="accessGateTitle">
+    <form class="access-panel" id="accessForm">
+      <p class="eyebrow">受限访问</p>
+      <h1 id="accessGateTitle">九洲药业先进材料拓展图谱</h1>
+      <label for="accessCode">访问码</label>
+      <div class="access-entry">
+        <input id="accessCode" name="accessCode" type="password" inputmode="numeric" autocomplete="one-time-code" placeholder="请输入访问码" required>
+        <button type="submit">进入</button>
+      </div>
+      <p class="access-error" id="accessError" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <header class="site-header">
+    <div>
+      <p class="eyebrow" data-i18n="ui.headerEyebrow">公开信息优先的研发筛选报告</p>
+      <h1 data-i18n="meta.title">九洲药业先进材料拓展图谱</h1>
+      <p class="lede" data-i18n="ui.headerLede">一个化合物级仪表盘，用于评估与九洲公开 CDMO 能力和技术平台相邻的半导体、先进封装、传感器和能源材料机会。</p>
+    </div>
+    <div class="header-tools">
+      <div class="source-policy">
+        <strong data-i18n="ui.sourcePolicyTitle">来源原则</strong>
+        <span data-i18n="ui.sourcePolicyBody">九洲公开事实与研发推论分开标注。</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-grid" aria-labelledby="thesis-title">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="ui.thesisEyebrow">执行摘要</p>
+        <h2 id="thesis-title" data-i18n="ui.thesisTitle">从医药 CDMO 能力延伸到高纯功能材料</h2>
+      </div>
+      <div class="thesis-panel" id="thesisPanel"></div>
+    </section>
+
+    <section class="section-grid" aria-labelledby="capability-title">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="ui.jiuzhouFitEyebrow">九洲匹配度</p>
+        <h2 id="capability-title" data-i18n="ui.capabilityTitle">公开能力图谱</h2>
+      </div>
+      <div class="capability-grid" id="capabilityGrid"></div>
+    </section>
+
+    <section class="dashboard" aria-labelledby="dashboard-title">
+      <div class="dashboard-heading">
+        <div>
+          <p class="eyebrow" data-i18n="ui.compoundAtlasEyebrow">化合物图谱</p>
+          <h2 id="dashboard-title" data-i18n="ui.dashboardTitle">按类别、匹配度、认证负担和阶段筛选</h2>
+        </div>
+        <div class="summary-strip" id="summaryStrip"></div>
+      </div>
+
+      <div class="dashboard-layout">
+        <aside class="filters" aria-label="报告筛选" data-i18n-aria-label="ui.reportFilters">
+          <div class="filter-block">
+            <h3 data-i18n="ui.platform">平台</h3>
+            <div id="categoryFilters"></div>
+          </div>
+          <div class="filter-block">
+            <label class="control-label" for="fitFilter" data-i18n="ui.minimumFit">最低九洲匹配度</label>
+            <input id="fitFilter" type="range" min="1" max="5" value="1">
+            <span id="fitFilterValue">1+</span>
+          </div>
+          <div class="filter-block">
+            <label class="control-label" for="burdenFilter" data-i18n="ui.maximumBurden">最高认证负担</label>
+            <input id="burdenFilter" type="range" min="1" max="5" value="5">
+            <span id="burdenFilterValue">5</span>
+          </div>
+        </aside>
+
+        <section class="atlas-area">
+          <div class="matrix-card">
+            <div class="card-header">
+              <h3 data-i18n="ui.opportunityMatrix">机会矩阵</h3>
+              <span data-i18n="ui.matrixSubtitle">匹配度 vs 认证负担</span>
+            </div>
+            <div class="matrix" id="matrix"></div>
+            <div class="mobile-detail-mount" id="mobileDetailMount" aria-live="polite"></div>
+          </div>
+          <div class="card-grid" id="compoundCards"></div>
+        </section>
+
+        <aside class="detail-drawer" id="detailDrawer" aria-labelledby="detailDrawerTitle" aria-live="polite">
+          <h3 class="drawer-title" id="detailDrawerTitle" data-i18n="ui.compoundDetail">化合物详情</h3>
+          <div id="detailContent"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-grid" aria-labelledby="roadmap-title">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="ui.roadmapEyebrow">3-5 年路线图</p>
+        <h2 id="roadmap-title" data-i18n="ui.roadmapTitle">打样、认证、试点、放大</h2>
+      </div>
+      <div class="roadmap" id="roadmap"></div>
+    </section>
+
+    <section class="section-grid" aria-labelledby="sources-title">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="ui.evidenceEyebrow">证据</p>
+        <h2 id="sources-title" data-i18n="ui.sourcesTitle">来源与审计轨迹</h2>
+      </div>
+      <div class="sources" id="sources"></div>
+    </section>
+  </main>
+
+  <script src="data.js?v=20260602-access-gate"></script>
+  <script src="app.js?v=20260602-access-gate"></script>
+</body>
+</html>
